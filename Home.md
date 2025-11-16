@@ -45,7 +45,7 @@ The most important step is correctly installing the plugin with compatible versi
 
 ### Setup
 
-1. Download the latest `CustomRecipes-1.0.0.jar` from [[Releases](https://github.com/hikarii-dev/Custom-Recipes/releases)]
+1. Download the latest `CustomRecipes-1.1.0.jar` from [[Releases](https://github.com/hikarii-dev/Custom-Recipes/releases)]
 2. Place the jar file in your server's `plugins` folder
 3. Start your server to generate default configuration
 4. Done! Use `/cr gui` to get started
@@ -66,30 +66,10 @@ The most important step is correctly installing the plugin with compatible versi
 
 ### Creating Your First Recipe
 
-**Option 1: GUI (Coming Soon)**
+**Option 1: GUI **
 - Use `/cr gui` -> Click "Create Recipe" button
 - Build your recipe visually
 
-**Option 2: Config File**
-1. Open `plugins/CustomRecipes/config.yml`
-2. Add your recipe key to `enabled-recipes`:
-   ```yaml
-   enabled-recipes:
-     - MyRecipe
-   ```
-3. Define the recipe at the bottom:
-   ```yaml
-   MyRecipe:
-     gui-name: "<gold>My Custom Item"
-     gui-description:
-       - "<gray>A special item!"
-     recipe:
-       - DIAMOND DIAMOND DIAMOND
-       - DIAMOND NETHER_STAR DIAMOND
-       - DIAMOND DIAMOND DIAMOND
-     material: ENCHANTED_GOLDEN_APPLE
-     amount: 1
-   ```
 4. Reload: `/cr reload`
 
 ---
@@ -124,6 +104,7 @@ RecipeName:
     - ITEM ITEM ITEM                # Middle row
     - ITEM ITEM ITEM                # Bottom row
   material: RESULT_MATERIAL         # Result item
+  hidden: false
   amount: 1                         # Amount (1-64)
 ```
 
@@ -165,6 +146,7 @@ BeeSpawnEgg:
     - HONEY_BOTTLE CLOCK HONEY_BOTTLE
     - HONEY_BOTTLE HONEY_BOTTLE HONEY_BOTTLE
   material: BEE_SPAWN_EGG
+  hidden: false
   amount: 1
 ```
 
@@ -177,6 +159,7 @@ EnderPearlStack:
     - ENDER_EYE ENDER_PEARL ENDER_EYE
     - ENDER_EYE ENDER_EYE ENDER_EYE
   material: ENDER_PEARL
+  hidden: false
   amount: 16
 ```
 
@@ -192,12 +175,12 @@ Need help? Join our [[Discord](https://discord.gg/ChTjgTqw3T)]!
 
 ## Roadmap
 Planned Features
-- [ ] Shapeless Recipes - Support for recipes without specific patterns
+- [✨] Shapeless Recipes - Support for recipes without specific patterns
 - [ ] Furnace Recipes - Custom smelting recipes
 - [ ] Brewing Recipes - Custom potion recipes
 - [ ] Smithing Recipes - Custom smithing table recipes
-- [ ] Recipe Editor GUI - In-game recipe creation interface
-- [ ] Recipe Export/Import - Share recipes between servers
+- [✨] Recipe Editor GUI - In-game recipe creation interface
+- [✨] Recipe Export/Import - Share recipes between servers
 - [ ] MySQL Support - Store recipes in database
 - [ ] Per-Player Recipes - Unlock recipes per player
 - [ ] Recipe Groups - Organize recipes into categories
