@@ -16,6 +16,7 @@
     - HONEY_BOTTLE CLOCK HONEY_BOTTLE
     - HONEY_BOTTLE HONEY_BOTTLE HONEY_BOTTLE
   material: BEE_SPAWN_EGG
+  hidden: false
   amount: 1
 </code></pre>
 <h3>Bulk Crafting</h3>
@@ -26,6 +27,7 @@
     - ENDER_EYE ENDER_PEARL ENDER_EYE
     - ENDER_EYE ENDER_EYE ENDER_EYE
   material: ENDER_PEARL
+  hidden: false
   amount: 16
 </code></pre>
 
