@@ -41,11 +41,11 @@ The most important step is correctly installing the plugin with compatible versi
 
 | Minecraft Version | Java Version | CustomRecipes |
 |-------------------|--------------|---------------|
-| 1.21.x | Java 21+ | Latest |
+| 1.21.x | Java 21+ | 1.1.2 |
 
 ### Setup
 
-1. Download the latest `CustomRecipes-1.1.0.jar` from [[Releases](https://github.com/hikarii-dev/Custom-Recipes/releases)]
+1. Download the latest `CustomRecipes-1.1.2.jar` from [[Releases](https://github.com/hikarii-dev/Custom-Recipes/releases)]
 2. Place the jar file in your server's `plugins` folder
 3. Start your server to generate default configuration
 4. Done! Use `/cr gui` to get started
@@ -63,6 +63,9 @@ The most important step is correctly installing the plugin with compatible versi
 | `/cr list` | List all recipes |
 | `/cr enable <recipe>` | Enable a recipe |
 | `/cr disable <recipe>` | Disable a recipe |
+| `/cr enable <recipe>` | Enable a recipe |
+| `/cr disable <recipe>` | Disable a recipe |
+| `/cr delete <recipe>` | Delete a recipe |
 
 ### Creating Your First Recipe
 
@@ -106,6 +109,8 @@ RecipeName:
   material: RESULT_MATERIAL         # Result item
   hidden: false
   amount: 1                         # Amount (1-64)
+  hidden: false                     # Hide from recipe mods until discovered
+  type: SHAPED                      # SHAPED or SHAPELESS
 ```
 
 ### Color Codes
@@ -130,6 +135,8 @@ Supports **MiniMessage** format:
 | `customrecipes.gui` | Open GUI | true |
 | `customrecipes.reload` | Reload config | op |
 | `customrecipes.manage` | Enable/disable/delete recipes | op |
+| `customrecipes.manage` | Enable/disable/delete recipes | op |
+| `customrecipes.update.notify` | Receive update notifications | op |
 
 ---
 
@@ -146,8 +153,9 @@ BeeSpawnEgg:
     - HONEY_BOTTLE CLOCK HONEY_BOTTLE
     - HONEY_BOTTLE HONEY_BOTTLE HONEY_BOTTLE
   material: BEE_SPAWN_EGG
-  hidden: false
   amount: 1
+  hidden: false                     # Hide from recipe mods until discovered
+  type: SHAPED                      # SHAPED or SHAPELESS
 ```
 
 ### Bulk Crafting
@@ -159,8 +167,9 @@ EnderPearlStack:
     - ENDER_EYE ENDER_PEARL ENDER_EYE
     - ENDER_EYE ENDER_EYE ENDER_EYE
   material: ENDER_PEARL
-  hidden: false
   amount: 16
+  hidden: false                     # Hide from recipe mods until discovered
+  type: SHAPED                      # SHAPED or SHAPELESS
 ```
 
 ---
@@ -174,14 +183,19 @@ Need help? Join our [[Discord](https://discord.gg/ChTjgTqw3T)]!
 ---
 
 ## Roadmap
-Planned Features
-- [✨] Shapeless Recipes - Support for recipes without specific patterns
-- [ ] Furnace Recipes - Custom smelting recipes
-- [ ] Brewing Recipes - Custom potion recipes
-- [ ] Smithing Recipes - Custom smithing table recipes
-- [✨] Recipe Editor GUI - In-game recipe creation interface
-- [✨] Recipe Export/Import - Share recipes between servers
-- [ ] MySQL Support - Store recipes in database
-- [ ] Per-Player Recipes - Unlock recipes per player
-- [ ] Recipe Groups - Organize recipes into categories
-- [ ] Recipe Dependencies - Require other recipes first
+
+### Completed
+- [✨] **Shapeless Recipes** - Support for recipes without specific patterns
+- [✨] **Recipe Editor GUI** - In-game recipe creation interface
+- [✨] **Recipe Export/Import** - Recipes saved as individual files
+- [✨] **Per-World Recipes** - Enable/disable recipes per world
+- [✨] **Hidden Recipes** - Discoverable recipes system
+
+### Planned Features
+- [ ] **Furnace Recipes** - Custom smelting recipes
+- [ ] **Brewing Recipes** - Custom potion recipes
+- [ ] **Smithing Recipes** - Custom smithing table recipes
+- [ ] **MySQL Support** - Store recipes in database
+- [ ] **Per-Player Recipes** - Unlock recipes per player
+- [ ] **Recipe Groups** - Organize recipes into categories
+- [ ] **Recipe Dependencies** - Require other recipes first
