@@ -3,36 +3,6 @@
 <!--StartFragment--><html><head></head><body><h1>Welcome to the CustomRecipes Wiki</h1>
 <p>Create your own custom Crafting, Furnace, Anvil, and other recipes with tons of configuration option</p>
 
-
-<hr>
-<h2>Examples</h2>
-<h3>Spawn Egg Recipe</h3>
-<pre><code class="language-yaml">BeeSpawnEgg:
-  gui-name: "&lt;yellow&gt;Bee Spawn Egg"
-  gui-description:
-    - "&lt;gray&gt;Craft using honey bottles"
-  recipe:
-    - HONEY_BOTTLE HONEY_BOTTLE HONEY_BOTTLE
-    - HONEY_BOTTLE CLOCK HONEY_BOTTLE
-    - HONEY_BOTTLE HONEY_BOTTLE HONEY_BOTTLE
-  material: BEE_SPAWN_EGG
-  hidden: false
-  amount: 1
-</code></pre>
-<h3>Bulk Crafting</h3>
-<pre><code class="language-yaml">EnderPearlStack:
-  gui-name: "&lt;dark_purple&gt;Ender Pearl Stack"
-  recipe:
-    - ENDER_EYE ENDER_EYE ENDER_EYE
-    - ENDER_EYE ENDER_PEARL ENDER_EYE
-    - ENDER_EYE ENDER_EYE ENDER_EYE
-  material: ENDER_PEARL
-  hidden: false
-  amount: 16
-</code></pre>
-
----
-
 ## Installation
 
 ### Requirements
