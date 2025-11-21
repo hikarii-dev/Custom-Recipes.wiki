@@ -95,19 +95,6 @@ The most important step is correctly installing the plugin with compatible versi
 
 ---
 
-## Configuration
-
-### Plugin Settings (`config.yml`)
-
-```yaml
-settings:
-  check-for-updates: true  # Check for plugin updates on startup
-  language: en_US          # Language file to use
-
-recipes:
-  enable-default-recipes: true  # Enable example recipes on first run
-```
-
 ### Recipe Format (Advanced)
 
 Recipes are stored in `plugins/CustomRecipes/recipes/` as YAML files.
